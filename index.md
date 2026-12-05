@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a sophomore Mechanical Engineering Student and NROTC Midshipman at Cornell University. I am also on the Drives subteam of the Mars Rover Project Team. I am looking for an internship for Summer 2027.
