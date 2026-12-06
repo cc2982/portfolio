@@ -14,8 +14,10 @@ name                     : Charles Clague
 description              : "Mechanical engineering student at Cornell on the Mars Rover Project Team"
 
 # Theme and Style
-theme: jekyll-theme-minimal
+#theme: jekyll-theme-minimal pages-themes/tactile@v0.2.0
 color_scheme: light # light/default, dark, aqua, or desert
+
+remote_theme: pages-themes/tactile@v0.2.0
 
 sass:
   style: compressed
@@ -38,6 +40,7 @@ kramdown:
 # Plugins (previously gems:)
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
 
 # Files that live in this repository but are never published to the web.
 # Setting this replaces Jekyll's own default list, so the Gemfile and vendor
