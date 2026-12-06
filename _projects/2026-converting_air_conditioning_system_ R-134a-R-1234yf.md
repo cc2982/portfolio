@@ -13,21 +13,56 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-condition system from R-134a to R-1234yf. In this conversion, it is assumed that both refrigerants operate under steady-state, have negligible pressure losses in the evaporator, condenser, and connecting lines, the expansion valve is isenthalpic, the compressor isentropic efficiency is 75%, and changes in kenetic and potential energy are negligible. Below is a simple diagram of the full sequence:
 
 !Air Conditioning Diagram({{ "/assets/images/air-conditioning-diagram.png" | relative_url }}){: .inline-image-r style="width: 200px"}
+
+<h2>R-1234yf State Table</h2>
 <table>
   <tr>
-    <th>Person 1</th>
-    <th>Person 2</th>
-    <th>Person 3</th>
+    <th>Quality</th>
+    <th>State 1</th>
+    <th>State 2</th>
+    <th>State 2s</th>
+    <th>State 3</th>
+    <th>State 4</th>
   </tr>
   <tr>
-    <td>Emil</td>
-    <td>Tobias</td>
-    <td>Linus</td>
+    <th>Pressure (bar)</th>
+    <th>3.73 bar</th>
+    <th>13.02 bar</th>
+    <th>-</th>
+    <th>13.02 bar</th>
+    <th>3.73 bar</th>
   </tr>
   <tr>
-    <td>16</td>
-    <td>14</td>
-    <td>10</td>
+    <th>Temperature (&deg;C) & Phase Description</th>
+    <th>5&deg;C Saturated Vapor</th>
+    <th>Saturated Liquid-Vapor (X=0.9722)</th>
+    <th>-</th>
+    <th>50&deg;C Saturated Liquid</th>
+    <th>Saturated Liquid-Vapor (X=0.3959)</th>
+  </tr>
+  <tr>
+    <th>Enthalpy (kJ/kG)</th>
+    <th>366.5200 kJ/kG</th>
+    <th>395.9317 kJ/kG</th>
+    <th>388.5788 kJ/kG</th>
+    <th>269.8500 kJ/kG</th>
+    <th>296.8500 kJ/kG</th>
+  </tr>
+  <tr>
+    <th>Specific Volume (m<sup>3</sup>/kG)</th>
+    <th>0.0482 m<sup>3</sup>/kG</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>Entropy (kJ/kG*K)</th>
+    <th>1.5987 kJ/kG*K</th>
+    <th>-</th>
+    <th>1.5987 kJ/kG*K</th>
+    <th>-</th>
+    <th>-</th>
   </tr>
 </table>
 
