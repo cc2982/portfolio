@@ -15,56 +15,14 @@ For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-con
 ![Air Conditioning Diagram]({{ "/assets/images/air-conditioning-diagram.png" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 <h2>R-1234yf State Table</h2>
-<table>
-  <tr>
-    <th>Quality</th>
-    <th>State 1</th>
-    <th>State 2</th>
-    <th>State 2s</th>
-    <th>State 3</th>
-    <th>State 4</th>
-  </tr>
-  <tr>
-    <th>Pressure (bar)</th>
-    <th>3.73 bar</th>
-    <th>13.02 bar</th>
-    <th>-</th>
-    <th>13.02 bar</th>
-    <th>3.73 bar</th>
-  </tr>
-  <tr>
-    <th>Temperature (&deg;C) & Phase Description</th>
-    <th>5&deg;C Saturated Vapor</th>
-    <th>Saturated Liquid-Vapor (X=0.9722)</th>
-    <th>-</th>
-    <th>50&deg;C Saturated Liquid</th>
-    <th>Saturated Liquid-Vapor (X=0.3959)</th>
-  </tr>
-  <tr>
-    <th>Enthalpy (kJ/kG)</th>
-    <th>366.5200 kJ/kG</th>
-    <th>395.9317 kJ/kG</th>
-    <th>388.5788 kJ/kG</th>
-    <th>269.8500 kJ/kG</th>
-    <th>296.8500 kJ/kG</th>
-  </tr>
-  <tr>
-    <th>Specific Volume (m<sup>3</sup>/kG)</th>
-    <th>0.0482 m<sup>3</sup>/kG</th>
-    <th>-</th>
-    <th>-</th>
-    <th>-</th>
-    <th>-</th>
-  </tr>
-  <tr>
-    <th>Entropy (kJ/kG*K)</th>
-    <th>1.5987 kJ/kG*K</th>
-    <th>-</th>
-    <th>1.5987 kJ/kG*K</th>
-    <th>-</th>
-    <th>-</th>
-  </tr>
-</table>
+
+| Quantities                      | State 1                | State 2                           | State 2s       | State 3                  | State 4                           |
+|---------------------------------|------------------------|-----------------------------------|----------------|--------------------------|-----------------------------------|
+| Pressure (bar)                  | 3.73 bar               | 13.02 bar                         |        -       | 13.02 bar                | 3.73 bar                          |
+| Temperature & Phase Description | 5 degC Saturated Vapor | Saturated Liquid-Vapor (X=0.9722) |        -       | 50 degC Saturated Liquid | Saturated Liquid-Vapor (X=0.3959) |
+| Enthalpy (kJ/kg)                | 366.5200 kJ/kg         | 395.9317 kJ/kg                    | 388.5788 kJ/kg | 269.8500 kJ/kg           | 296.8500 kJ/kg                    |
+| Entropy (kJ/kg*K)               | 1.5987 kJ/kg*K         |                 -                 |        -       |             -            |                 -                 |
+| Specific Volume (m^3/kg)        | 0.0483 m^3/kg          |                 -                 | 1.5987 kJ/kg*K |             -            |                 -                 |
 
 
 
