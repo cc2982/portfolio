@@ -24,7 +24,15 @@ For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-con
 | Entropy (kJ/kg*K)               | 1.5987 kJ/kg*K         |                 -                 |        -       |             -            |                 -                 |
 | Specific Volume (m^3/kg)        | 0.0483 m^3/kg          |                 -                 | 1.5987 kJ/kg*K |             -            |                 -                 |
 
+<h2>R-123a and R-1234yf Performance Comparison</h2>
 
+| Quality                                                    | R-123a       | R-1234yf      |
+|------------------------------------------------------------|--------------|---------------|
+| Refrigeration Effect (q,e) (kJ/kg)                         | 129.20 kJ/kg | 96.67 kJ/kg   |
+| Compressor Power (W,c = m(h,2-h,1)) (kW)                   | 1.79 kW      | 1.9776 kW     |
+| Cooling Coefficent of Performance (COP = Q,c / W,c)        | 3.63         | 3.2868        |
+| Condenser Heat-Rejection Rate (Q,c = Q,e + W,c) (kW)       | 8.29 kW      | 8.4776 kW     |
+| Compressor inlet volumetric Flow Rate (V,1 = mv,1) (m^3/h) | 10.19 m^3/h  | 11.6676 m^3/h |
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
