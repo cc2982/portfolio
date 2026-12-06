@@ -11,6 +11,7 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 > filler, here to show what a finished page looks like.
 
 For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-condition system from R-134a to R-1234yf. In this conversion, it is assumed that both refrigerants operate under steady-state, have negligible pressure losses in the evaporator, condenser, and connecting lines, the expansion valve is isenthalpic, the compressor isentropic efficiency is 75%, and changes in kenetic and potential energy are negligible. Below is a simple diagram of the full sequence:
+
 !Air Conditioning Diagram({{ "/assets/images/air-conditioning-diagram.png" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
