@@ -3,7 +3,7 @@ layout: project
 title: Air Conditioning System Conversion
 description: Converting from R-123a to R-1234yf
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/air-conditioning-diagram.png
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
