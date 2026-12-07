@@ -87,11 +87,9 @@ We can solve for h<sub>2</sub> with
 <p align="center">&mu;<sub>c</sub> = 0.75 = (h<sub>2s</sub> - h<sub>1</sub>)/(h<sub>2</sub> - h<sub>1</sub>) = (388.5788 kJ/kg - 366.5200 kJ/kg)/(h<sub>2</sub> - 366.5200 kJ/kg),</p>
 
 where 
-<p align="center">&mu;h<sub>2</sub> = 395.9317 kJ/kg.</p>
+<p align="center">h<sub>2</sub> = 395.9317 kJ/kg.</p>
 
-
-
-
+Below is a consolidated chart of the values from above:
 
 <h2>R-1234yf State Table</h2>
 
@@ -103,7 +101,12 @@ where
 | Entropy (kJ/kg*K)               | 1.5987 kJ/kg*K         |                 -                 |        -       |             -            |                 -                 |
 | Specific Volume (m^3/kg)        | 0.0483 m^3/kg          |                 -                 | 1.5987 kJ/kg*K |             -            |                 -                 |
 
-<h2>R-123a and R-1234yf Performance Comparison</h2>
+<h2>Comparison of R-1234yf to R-123a</h2>
+
+
+
+
+<h2>R-123a and R-1234yf Performance Comparison Chart</h2>
 
 | Quality                                                    | R-123a       | R-1234yf      |
 |------------------------------------------------------------|--------------|---------------|
