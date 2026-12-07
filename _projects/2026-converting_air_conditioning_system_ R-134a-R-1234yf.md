@@ -53,6 +53,7 @@ we need to first consider an isentropic State 2 before the actual State 2. When 
 <p align="center">s<sub>2s</sub> = s<sub>1</sub> = 1.5987 kJ/kg*K.</p>
 
 Going to the R-1234yf Property Tables, we see that we need to interpolate to find our missing values:
+
 | s<sub>g</sub> (kJ/kg*K)  | s<sub>f</sub> (kJ/kg*K) | h<sub>g</sub> (kJ/kg) | h<sub>f</sub> (kJ/kg) | P (bar) |
 |--------------------------|-------------------------|-----------------------|-----------------------|---------|
 | 1.2309 kJ/kg*K           | 1.6092 kJ/kg*K          | 269.7354 kJ/kg        | 391.9461 kJ/kg        |13.00 bar|
@@ -60,6 +61,7 @@ Going to the R-1234yf Property Tables, we see that we need to interpolate to fin
 | 1.2338 kJ/kg*K           | 1.6093 kJ/kg*K          | 270.7084 kJ/kg        | 392.2233 kJ/kg        |13.20 bar|
 
 After interpolation, the values become as such:
+
 | s<sub>g</sub> (kJ/kg*K)  | s<sub>f</sub> (kJ/kg*K) | h<sub>g</sub> (kJ/kg) | h<sub>f</sub> (kJ/kg) | P (bar)   |
 |--------------------------|-------------------------|-----------------------|-----------------------|-----------|
 | 1.2309 kJ/kg*K           | 1.6092 kJ/kg*K          | 269.7354 kJ/kg        | 391.9461 kJ/kg        | 13.00 bar |
@@ -88,6 +90,7 @@ where
 
 Below is a consolidated chart of the values from above:
 <h2>R-1234yf State Table</h2>
+
 | Quantities                          | State 1                | State 2                           | State 2s       | State 3                  | State 4                           |
 |-------------------------------------|------------------------|-----------------------------------|----------------|--------------------------|-----------------------------------|
 | Pressure (bar)                      | 3.73 bar               | 13.02 bar                         |        -       | 13.02 bar                | 3.73 bar                          |
@@ -118,6 +121,7 @@ The compressor inlet volumetric flow rate V<sub>1</sub> is found by
 
 Below is a table of the values from above:
 <h2>R-123a and R-1234yf Performance Comparison Chart</h2>
+
 | Quality                                                                                | R-123a       | R-1234yf                     |
 |----------------------------------------------------------------------------------------|--------------|------------------------------|
 | Refrigeration Effect (q<sub>e</sub>) (kJ/kg)                                           | 129.20 kJ/kg | 96.67 kJ/kg                  |
