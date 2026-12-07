@@ -11,7 +11,7 @@ For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-con
 
 ![Air Conditioning Diagram](/assets/images/air-conditioning-diagram.png)
 
-<h3>Pressure:</h3>
+<h2>Pressure:</h2>
 
 Since the refrigerant is a saturated vapor at State 1 and the evaporator exit temperature is T<sub>e</sub>=5°C, we can use the R-1234yf Temperature Table to find the evaporator pressure
 
@@ -30,7 +30,7 @@ Because the pressure does not change between the compressor and expansion valve,
 The compression ratio for this compressor-expansion valve system is 
 <p align="center">r<sub>p</sub> = P<sub>2</sub>/P<sub>1</sub> = 13.02 bar/3.73 bar = 3.49.</p>
 
-<h3>State Quantities:</h3>
+<h2>State Quantities:</h2>
 
 **State 1:**
 These values can be found directly from the R-1234yf table where R-1234yf as a saturated vapor at 5°C has the properties:
