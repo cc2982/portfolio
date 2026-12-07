@@ -15,7 +15,7 @@ description              : "Mechanical engineering student at Cornell on the Mar
 
 # Theme and Style
 color_scheme: dark # light/default, dark, aqua, or desert
-theme: jekyll-theme-minimal
+theme: jekyll-theme-tactile
 
 sass:
   style: compressed
