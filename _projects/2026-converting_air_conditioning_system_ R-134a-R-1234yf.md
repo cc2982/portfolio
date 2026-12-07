@@ -125,11 +125,25 @@ Below is a table of the values from above:
 | Quality                                                                                | R-123a       | R-1234yf                     |
 |----------------------------------------------------------------------------------------|--------------|------------------------------|
 | Refrigeration Effect (q<sub>e</sub>) (kJ/kg)                                           | 129.20 kJ/kg | 96.67 kJ/kg                  |
+| Mass Flow Rate (kg/s)                                                                  |0.05031 kg/s  | 0.06724 kg/s                 |
 | Compressor Power (W<sub>c</sub> = m(h<sub>2</sub>-h<sub>2</sub>)) (kW)                 | 1.79 kW             | 1.9776 kW             |
 | Cooling Coefficient of Performance (COP = Q<sub>e</sub>/W<sub>c</sub>)                 | 3.63                | 3.2868                |
 | Condenser Heat-Rejection Rate (Q<sub>c</sub> = Q<sub>e</sub> + W<sub>c</sub>) (kW)     | 8.29 kW             | 8.4776 kW             |
 | Compressor Inlet Volumetric Flow Rate (V<sub>1</sub> = m<sub>1</sub>) (m<sup>3</sup>/h)|10.19 m<sup>3</sup>/h|11.6676 m<sup>3</sup>/h|
 
+<h2>Evaluation</h2>
 
-
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+The required refrigerant mass flow rate increases by 33.65%, where R-123a only needs 0.05031 kg/s while R-1234yf requires 0.06724 to operate at 6.50 kW evaporator cooling capacity.
+The compressor inlet volumetric flow rate increases 14.50%, where R-123a flows at a rate of 10.19 m<sup>3</sup>/h where R-1234yf flows at a rate of 11.6676 m<sup>3</sup>/h.
+If the compressor speed and volumetric efficiency are the same between both refrigerants,
+<p align="center">V<sub>1</sub> = &mu;<sub>v</sub>V<sub>d</sub>N.</p>
+Taking the ratio for both refrigerants,
+<p align="center">V<sub>d,1234yf</sub> / V<sub>d,123a</sub> = V<sub>1,1234yf</sub> / V<sub>1,123a</sub> = 11.6676 m<sup>3</sup>/h / 10.19 m<sup>3</sup>/h = 1.145.</p>
+Hence, the compressor displacement would need to be increased by a factor of 1.145.
+The compressor power required increased from 1.79 kW to 1.9776 kW, a 10.48% increase. More energy is needed to power the compressor.
+The coefficient of performance decreases from 3.63 to 3.2868, a 9.45% decrease. The new refrigerant is worse at absorbing energy per compressor work than the old refrigerant. 
+The condenser heat-rejection requirement changes from 8.29 kW to 8.4776 kW, a 2.26% increase, thus, more energy must be removed from the refrigerant in the condenser.
+The compressor and condenser pressure decreases from 13.189 bar to 13.02 bar, about 0.169 bar. The expansion valve and evaporator pressure increases from 3.626 bar to 3.73 bar, about 0.104 bar.
+<br>
+<br>
+By changing the refrigerant, the compressor would need to become "stronger" since more energy is required to produce the same cooling capacity and maintain the same evaporator temperature (from 8.29 kW to 8.4776 kW). Additionally, the car's radiator would need to displace more heat than before (from 8.29 kW to 8.4776 kW). Also, the required mass flow rate of R-1234yf is greater than R-123a, meaning, most likely, the system's low and high pressure lines may need to be increased in diameter to account for the additional refrigerant. While R-1234yf may have reduced environmental impact, it requires more energy to operate, and has a lower coefficient of performance of 3.2868 when compared to R-123a which has a COP of 3.63.
