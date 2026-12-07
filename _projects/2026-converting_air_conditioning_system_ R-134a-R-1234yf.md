@@ -9,10 +9,9 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 
 For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-condition system from R-134a to R-1234yf. In this system, the evaporator cooling capacity must remain the same while operating at the same evaporator temperature. Furthermore, it is assumed that both refrigerants operate under steady-state, have negligible pressure losses in the evaporator, condenser, and connecting lines, the expansion valve is isenthalpic, the compressor isentropic efficiency is 75%, and changes in kenetic and potential energy are negligible. Additionally, saturated vapor enters the compressor with zero suction superheat and saturated liquid leaves the condenser with zero liquid subcooling. The R-123a data has been supplied as well as the property tables for R-1234yf. Below is a simple diagram of the full sequence:
 
-<img src="/assets/images/air-conditioning-diagram.png" alt="Air Conditioning Diagram" width="800" height="800">
+![Air Conditioning Diagram]({{ "/assets/images/air-conditioning-diagram.png" | relative_url }}){: .inline-image-l}
 
 <h2>Pressure:</h2>
-
 Since the refrigerant is a saturated vapor at State 1 and the evaporator exit temperature is T<sub>e</sub>=5°C, we can use the R-1234yf Temperature Table to find the evaporator pressure
 
 <p align="center">P<sub>e</sub>(T<sub>e</sub>) = P<sub>e</sub>(5°C) = 3.73 bar.</p>
@@ -31,7 +30,6 @@ The compression ratio for this compressor-expansion valve system is
 <p align="center">r<sub>p</sub> = P<sub>2</sub>/P<sub>1</sub> = 13.02 bar/3.73 bar = 3.49.</p>
 
 <h2>State Quantities:</h2>
-
 **State 1:**
 These values can be found directly from the R-1234yf table where R-1234yf as a saturated vapor at 5°C has the properties:
 <p align="center">h<sub>1</sub> = h<sub>f,1</sub> = 366.52 kJ/kg, v<sub>1</sub> = 0.0482 m<sup>3</sup>/kg, s<sub>1</sub> = 1.5987 kJ/kg*K.</p>
@@ -53,8 +51,8 @@ Since State 2 has is not isentropic and the isentropic compressor efficiency is
 <p align="center">&mu;<sub>c</sub>=75%,</p>
 we need to first consider an isentropic State 2 before the actual State 2. When State 2 is considered to be isentropic,
 <p align="center">s<sub>2s</sub> = s<sub>1</sub> = 1.5987 kJ/kg*K.</p>
-Going to the R-1234yf Property Tables, we see that we need to interpolate to find our missing values:
 
+Going to the R-1234yf Property Tables, we see that we need to interpolate to find our missing values:
 | s<sub>g</sub> (kJ/kg*K)  | s<sub>f</sub> (kJ/kg*K) | h<sub>g</sub> (kJ/kg) | h<sub>f</sub> (kJ/kg) | P (bar) |
 |--------------------------|-------------------------|-----------------------|-----------------------|---------|
 | 1.2309 kJ/kg*K           | 1.6092 kJ/kg*K          | 269.7354 kJ/kg        | 391.9461 kJ/kg        |13.00 bar|
@@ -62,7 +60,6 @@ Going to the R-1234yf Property Tables, we see that we need to interpolate to fin
 | 1.2338 kJ/kg*K           | 1.6093 kJ/kg*K          | 270.7084 kJ/kg        | 392.2233 kJ/kg        |13.20 bar|
 
 After interpolation, the values become as such:
-
 | s<sub>g</sub> (kJ/kg*K)  | s<sub>f</sub> (kJ/kg*K) | h<sub>g</sub> (kJ/kg) | h<sub>f</sub> (kJ/kg) | P (bar)   |
 |--------------------------|-------------------------|-----------------------|-----------------------|-----------|
 | 1.2309 kJ/kg*K           | 1.6092 kJ/kg*K          | 269.7354 kJ/kg        | 391.9461 kJ/kg        | 13.00 bar |
@@ -90,9 +87,7 @@ where
 <p align="center">h<sub>2</sub> = 395.9317 kJ/kg.</p>
 
 Below is a consolidated chart of the values from above:
-
 <h2>R-1234yf State Table</h2>
-
 | Quantities                          | State 1                | State 2                           | State 2s       | State 3                  | State 4                           |
 |-------------------------------------|------------------------|-----------------------------------|----------------|--------------------------|-----------------------------------|
 | Pressure (bar)                      | 3.73 bar               | 13.02 bar                         |        -       | 13.02 bar                | 3.73 bar                          |
@@ -123,7 +118,6 @@ The compressor inlet volumetric flow rate V<sub>1</sub> is found by
 
 Below is a table of the values from above:
 <h2>R-123a and R-1234yf Performance Comparison Chart</h2>
-
 | Quality                                                                                | R-123a       | R-1234yf                     |
 |----------------------------------------------------------------------------------------|--------------|------------------------------|
 | Refrigeration Effect (q<sub>e</sub>) (kJ/kg)                                           | 129.20 kJ/kg | 96.67 kJ/kg                  |
