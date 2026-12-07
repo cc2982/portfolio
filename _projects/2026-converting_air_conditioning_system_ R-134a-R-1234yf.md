@@ -3,13 +3,13 @@ layout: project
 title: Air Conditioning System Conversion
 description: Converting from R-123a to R-1234yf
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/air-conditioning-diagram.png
+image: /assets/images/air-conditioning-diagram.jpeg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
 For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-condition system from R-134a to R-1234yf. In this system, the evaporator cooling capacity must remain the same while operating at the same evaporator temperature. Furthermore, it is assumed that both refrigerants operate under steady-state, have negligible pressure losses in the evaporator, condenser, and connecting lines, the expansion valve is isenthalpic, the compressor isentropic efficiency is 75%, and changes in kenetic and potential energy are negligible. Additionally, saturated vapor enters the compressor with zero suction superheat and saturated liquid leaves the condenser with zero liquid subcooling. The R-123a data has been supplied as well as the property tables for R-1234yf. Below is a simple diagram of the full sequence:
 
-![Air Conditioning System]({{ "/assets/images/air-conditioning-diagram.png" | relative_url }}){: .inline-image-l}
+![Air Conditioning System]({{ "/assets/images/air-conditioning-diagram.jpeg" | relative_url }}){: .inline-image-l}
 
 <h2>Pressure:</h2>
 Since the refrigerant is a saturated vapor at State 1 and the evaporator exit temperature is T<sub>e</sub>=5°C, we can use the R-1234yf Temperature Table to find the evaporator pressure
