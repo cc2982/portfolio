@@ -14,10 +14,8 @@ name                     : Charles Clague
 description              : "Mechanical engineering student at Cornell on the Mars Rover Project Team"
 
 # Theme and Style
-#theme: jekyll-theme-minimal pages-themes/tactile@v0.2.0
 color_scheme: dark # light/default, dark, aqua, or desert
-
-remote_theme: pages-themes/tactile@v0.2.0
+theme: jekyll-theme-minimal
 
 sass:
   style: compressed
