@@ -9,7 +9,6 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 
 For MAE 2210 Thermodynamics, we have been asked to convert an automobile air-condition system from R-134a to R-1234yf. In this system, the evaporator cooling capacity must remain the same while operating at the same evaporator temperature. Furthermore, it is assumed that both refrigerants operate under steady-state, have negligible pressure losses in the evaporator, condenser, and connecting lines, the expansion valve is isenthalpic, the compressor isentropic efficiency is 75%, and changes in kenetic and potential energy are negligible. Additionally, saturated vapor enters the compressor with zero suction superheat and saturated liquid leaves the condenser with zero liquid subcooling. The R-123a data has been supplied as well as the property tables for R-1234yf. Below is a simple diagram of the full sequence:
 
-
 ![Air Conditioning System]({{ "/portfolio/assets/images/air-conditioning-diagram.jpg" | relative_url }})
 
 <h2>Pressure:</h2>
