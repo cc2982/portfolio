@@ -74,14 +74,25 @@ By symmetry, nodes H, I, J, K, and L are exactly the same, only reflected across
 
 | Member | Internal Load                             | Equal Member |
 |--------|-------------------------------------------|--------------|
-| AB     | \sqrt{2}(12.5kN+(5Wa/2)+7Ws (Compression) | JL           |
+| AB     | $\sqrt{2}$(12.5kN+(5Wa/2)+7Ws (Compression) | JL           |
 | AC     | 12.5kN+(5Wa/2)+7Ws (Tension)              | KL           |
 | CE     | 12.5kN+(5Wa/2)+7Ws (Tension)              | IK           |
 | BC     | 5kN+3Ws/2 (Tension)                       | JK           |
-| BE     | \sqrt{2}(7.5kN+(9Wa/2)+(3Ws/2)) (Tension) | IJ           |
+| BE     | $\sqrt{2}$(7.5kN+(9Wa/2)+(3Ws/2)) (Tension) | IJ           |
 | BD     | 20kN+5Wa+(25Ws/2) (Compression)           | HJ           |
 | ED     | 2.5kN+3Ws+Wa (Compression)                | HE           |
 | EG     | 20kN+(23Ws/2)+4Wa (Tension)               | GI           |
 | DG     | $sqrt{2}$ (2.5kN+(3Ws/2)+(Wa/2) (Tension)   | GH           |
 | DF     | 22.5kN+(13Wa/2)+14Ws (Compression)        | FH           |
 | GF     | 3Ws/2 (Tension)                           |              |
+
+Since we have the equations for the internal force of each member based on the weight force of the straight and diagonal members, we can plug these into Desmos and have sliders for the member weight forces. 
+
+Looking at the possible materials, High Strength Low Allow Steel, specifically ASTM-A913 Grade 450 has the best yield strength to density ratio. ASTM-A913 Grade 450 has a yield stress of 450 MPa, so with a factor of safety of 2, the member stress must not exceed 225 MPa. After tabulating the force values into Desmos, we see that the members with the highest internal forces are FH and DF. To note, the weights of both types of members is 7860 kg/m<sup>3</sup>(A)(L)(g), where A is the cross sectional area (which is the same for both types of members), L is the respective length of the member, and g is the gravitational acceleration in m/s<sup>2</sup>. 
+
+Looking to cross sectional shapes, which will be same for both types of members, we start with American Standard S Shapes. In order to reduce weight, I first try S75X8.5, where the mass per length is 8.5 kg/m. In Desmos, I set up the force functions divided by the cross sectional area. (I would use 8.5 kg/m since this is a more accurate value than using the density and cross sectional area. From this we find that the highest stress, which is on members DF and FH is, is 24.6 MPa, which is much lower than the maximum stress of 225 MPa. Below is a diagram of S75X8.5:
+![crosssection](/assets/images/bridge-images/crosssection.jpg)
+
+In order to confirm this shape, I need to use the method of virtual work or the unit-load method to analyze the maximum deflection. After performing this analysis, I find the equation:
+![virtualwork](/assets/images/bridge-images/virtualwork.jpg)
+
