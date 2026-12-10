@@ -82,6 +82,6 @@ By symmetry, nodes H, I, J, K, and L are exactly the same, only reflected across
 | BD     | 20kN+5Wa+(25Ws/2) (Compression)           | HJ           |
 | ED     | 2.5kN+3Ws+Wa (Compression)                | HE           |
 | EG     | 20kN+(23Ws/2)+4Wa (Tension)               | GI           |
-| DG     | \sqrt{2}(2.5kN+(3Ws/2)+(Wa/2) (Tension)   | GH           |
+| DG     | $sqrt{2}$ (2.5kN+(3Ws/2)+(Wa/2) (Tension)   | GH           |
 | DF     | 22.5kN+(13Wa/2)+14Ws (Compression)        | FH           |
 | GF     | 3Ws/2 (Tension)                           |              |
