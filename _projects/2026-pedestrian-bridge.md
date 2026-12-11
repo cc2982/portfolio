@@ -23,7 +23,7 @@ For MAE 2020 Statics and Mechanics of Solids, we have been asked to design a lig
 <h2>Initial Design</h2>
 To start, I decided to go with a Pratt Truss design since it is very common and mainstream, especially for a standard pedestrian bridge. Additionally, since it is common, the design is tried and true, and contractors should already have experience with a design like this. Below is a drawing of the design, with a pin and roller support. Each node/pin is labeled with a letter. 
 
-![Initial Design](/assets/images/bridge-images/initial-truss-sketch.jpg)
+![Initial Design]({{ "/assets/images/bridge-images/initial-truss-sketch.jpg" | relative_url }})
 
 <h2>Analysis of Loads</h2>
 In order to determine which material to use, I first had to analyze the total load on the bridge. We know about the 30 kN pedestrian load (2.5 kN/m) but we must also consider the self weight. To do this, I separated these two loads, drew diagrams explaining these loads, and then created free body diagrams for each of the nodes.
