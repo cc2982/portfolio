@@ -53,7 +53,9 @@ Please note that Ws is the weight force of the straight members and Wa is the we
 <h2>Analysis of Nodes</h2>
 To find the reaction forces, we can consider the truss as one body, and sum the applied forces with the weights of the members. By symmetry, we see that R<sub>A</sub>=R<sub>B</sub>=1/2(30kN+6W<sub>A</sub>+15<sub>S</sub>)
 By exploding the truss and considering each of the nodes itself and members as just forces in tension, we have this diagram where we can find each of the internal forces:
-![nodefbd](/assets/images/bridge-images/nodeFBD.jpg)
+
+![nodefbd]({{ "/assets/images/bridge-images/nodeFBD.jpg" | relative_url }})
+
 (The member forces are blue, external loads are purple, and the reaction forces are red)
 
 For each of the nodes, I consider each one individually to find the forces at each one. They are listed in the order I found them.
