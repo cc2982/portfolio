@@ -3,8 +3,8 @@ layout: project
 title: Ithaca Pedestrian Bridge
 description: Building a lightweight pedestrian bridge across a narrow gorge.
 featured: true   # change to true to always show this project on your home page
-image: ![titlephoto](/assets/images/bridge-images/topphoto.jpg)
-imagealt: titlephoto
+image: ![titlephoto](/assets/images/bridge-images/topphoto.jpg/)
+imagealt:
 ---
 
 For MAE 2020 Statics and Mechanics of Solids, we have been asked to design a lightweight pedestrian bridge across a narrow gorge. This bridge must support pedestrians safely while minimizing the amount of material used. Thermal expansion is not considered, the 30 kN load is uniformly distributed across the top of the bridge, and ridged. Each of the members are straight connected by idealized pin joints, and the truss is symmetrical about the centerline of the bridge. Below is a table outlining the design requirements:
