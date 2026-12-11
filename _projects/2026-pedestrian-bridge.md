@@ -3,8 +3,8 @@ layout: project
 title: Ithaca Pedestrian Bridge
 description: Building a lightweight pedestrian bridge across a narrow gorge.
 featured: true   # change to true to always show this project on your home page
-image: 
-imagealt: 
+image: ![titlephoto](/assets/images/bridge-images/topphoto.jpg)
+imagealt: titlephoto
 ---
 
 For MAE 2020 Statics and Mechanics of Solids, we have been asked to design a lightweight pedestrian bridge across a narrow gorge. This bridge must support pedestrians safely while minimizing the amount of material used. Thermal expansion is not considered, the 30 kN load is uniformly distributed across the top of the bridge, and ridged. Each of the members are straight connected by idealized pin joints, and the truss is symmetrical about the centerline of the bridge. Below is a table outlining the design requirements:
@@ -22,10 +22,12 @@ For MAE 2020 Statics and Mechanics of Solids, we have been asked to design a lig
 
 <h2>Initial Design</h2>
 To start, I decided to go with a Pratt Truss design since it is very common and mainstream, especially for a standard pedestrian bridge. Additionally, since it is common, the design is tried and true, and contractors should already have experience with a design like this. Below is a drawing of the design, with a pin and roller support. Each node/pin is labeled with a letter. 
+
 ![Initial Design](/assets/images/bridge-images/initial-truss-sketch.jpg)
 
 <h2>Analysis of Loads</h2>
 In order to determine which material to use, I first had to analyze the total load on the bridge. We know about the 30 kN pedestrian load (2.5 kN/m) but we must also consider the self weight. To do this, I separated these two loads, drew diagrams explaining these loads, and then created free body diagrams for each of the nodes.
+
 ![WeightDiagrams](/assets/images/bridge-images/Weightdiagram.jpg)
 For the pedestrian load, it is evenly distributed across the whole length of the bridge. Since the unit force per length is 2.5 kN/m and each member is 2 m, I split each member in half, (as shown in the top right with blue pen), and found that each node carries 5 kN with the nodes at the supports carrying 2.5 kN. Since the load is on the bottom, this force is only applied to the bottom nodes.
 For self-weight, we assume that each of the nodes supports half of a member's weight. Below is a chart describing the self-weight at each node:
