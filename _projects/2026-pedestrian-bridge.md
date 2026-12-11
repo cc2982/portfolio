@@ -28,7 +28,8 @@ To start, I decided to go with a Pratt Truss design since it is very common and 
 <h2>Analysis of Loads</h2>
 In order to determine which material to use, I first had to analyze the total load on the bridge. We know about the 30 kN pedestrian load (2.5 kN/m) but we must also consider the self weight. To do this, I separated these two loads, drew diagrams explaining these loads, and then created free body diagrams for each of the nodes.
 
-![WeightDiagrams](/assets/images/bridge-images/Weightdiagram.jpg)
+![Weight Diagrams]({{ "/assets/images/bridge-images/Weightdiagram.jpg" | relative_url }})
+
 For the pedestrian load, it is evenly distributed across the whole length of the bridge. Since the unit force per length is 2.5 kN/m and each member is 2 m, I split each member in half, (as shown in the top right with blue pen), and found that each node carries 5 kN with the nodes at the supports carrying 2.5 kN. Since the load is on the bottom, this force is only applied to the bottom nodes.
 For self-weight, we assume that each of the nodes supports half of a member's weight. Below is a chart describing the self-weight at each node:
 
@@ -58,25 +59,25 @@ By exploding the truss and considering each of the nodes itself and members as j
 For each of the nodes, I consider each one individually to find the forces at each one. They are listed in the order I found them.
 
 **A**
-![nodea](/assets/images/bridge-images/NodeA.jpg)
+![nodea]({{ "/assets/images/bridge-images/NodeA.jpg" | relative_url }})
 
 **C**
-![nodefbd](/assets/images/bridge-images/NodeC.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeC.jpg" | relative_url }})
 
 **B**
-![nodefbd](/assets/images/bridge-images/NodeB.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeB.jpg" | relative_url }})
 
 **E**
-![nodefbd](/assets/images/bridge-images/NodeE.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeE.jpg" | relative_url }})
 
 **D**
-![nodefbd](/assets/images/bridge-images/NodeD.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeD.jpg" | relative_url }})
 
 **F**
-![nodefbd](/assets/images/bridge-images/NodeF.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeF.jpg" | relative_url }})
 
 **G**
-![nodefbd](/assets/images/bridge-images/NodeG.jpg)
+![nodefbd]({{ "/assets/images/bridge-images/NodeG.jpg" | relative_url }})
 
 <h2>Internal Member Forces</h2>
 By symmetry, nodes H, I, J, K, and L are exactly the same, only reflected across the midline of the bridge. From this analysis, each of the internal loads of the members are tabulated below:
@@ -103,11 +104,10 @@ Looking at the possible materials, High Strength Low Allow Steel, specifically A
 <h2>Cross-section Shape</h2>
 Looking to cross sectional shapes, which will be same for both types of members, we start with American Standard S Shapes. In order to reduce weight, I first try S75X8.5, where the mass per length is 8.5 kg/m. In Desmos, I set up the force functions divided by the cross sectional area. (I would use 8.5 kg/m since this is a more accurate value than using the density and cross sectional area. From this we find that the highest stress, which is on members DF and FH is, is 24.6 MPa, which is much lower than the maximum stress of 225 MPa. Below is a diagram of S75X8.5:
 
-![crosssection](/assets/images/bridge-images/crosssection.jpg)
+![crosssection]({{ "/assets/images/bridge-images/crosssection.jpg" | relative_url }})
 In order to confirm this shape, I need to use the method of virtual work or the unit-load method to analyze the maximum deflection. After performing this analysis using a unit load at node G, I find the equation:
 
-![crosssection](/assets/images/bridge-images/virtualwork.jpg)
-
+![crosssection]({{ "/assets/images/bridge-images/virtualwork.jpg" | relative_url }})
 By plugging in values for the materials I've selected, I find a deflection of 1.315 mm, which is much lower than the maximum 25 mm of deflection.
 
 <h2>Mass Calculation</h2>
